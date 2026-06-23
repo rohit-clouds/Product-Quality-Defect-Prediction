@@ -1,4 +1,9 @@
 # Product Quality Defect Prediction System
+![Python](https://img.shields.io/badge/Python-3.14-blue)
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green)
+
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ## Project Overview
 
